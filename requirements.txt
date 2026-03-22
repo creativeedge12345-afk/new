@@ -1,0 +1,4 @@
+discord.py
+psycopg2-binary
+mysql-connector-python
+python-dotenv
